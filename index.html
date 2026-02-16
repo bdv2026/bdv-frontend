@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>BDV – Shopping Virtual Bom Doutor Varejo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    body {
+      margin: 0;
+      background: #000000;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: #00FF88;
+    }
+
+    .container {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .fachada {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    h1 {
+      position: absolute;
+      top: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 20px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #00FF55;
+      text-shadow: 0 0 18px rgba(0,255,100,0.9);
+    }
+
+    .info {
+      position: absolute;
+      max-width: 280px;
+      font-size: 13px;
+      line-height: 1.5;
+      background: rgba(0, 0, 0, 0.75);
+      padding: 14px 16px;
+      border-radius: 10px;
+      border: 1px solid rgba(0, 255, 120, 0.5);
+      box-shadow: 0 0 18px rgba(0, 255, 120, 0.35);
+    }
+
+    .top-left { top: 70px; left: 30px; }
+    .top-right { top: 70px; right: 30px; }
+    .bottom-left { bottom: 40px; left: 30px; }
+    .bottom-right { bottom: 40px; right: 30px; }
+
+    .guia {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #00FF88, #003322);
+      box-shadow: 0 0 14px rgba(0,255,120,1);
+      animation: pulse 2.8s infinite ease-in-out;
+      flex-shrink: 0;
+    }
+
+    @keyframes pulse {
+      0%   { transform: scale(1); opacity: 0.8; }
+      50%  { transform: scale(1.15); opacity: 1; }
+      100% { transform: scale(1); opacity: 0.8; }
+    }
+
+    .titulo {
+      font-size: 12px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #00FF55;
+    }
+
+    .texto {
+      opacity: 0.95;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <h1>Sistema BDV Online</h1>
+
+    <img src="fachada.png" alt="Fachada do Shopping BDV" class="fachada" />
+
+    <!-- Guia 1 -->
+    <div class="info top-left">
+      <div class="guia">
+        <div class="avatar"></div>
+        <div class="titulo">Navegação por Setores</div>
+      </div>
+      <div class="texto">
+        Ambientes organizados como um shopping real.
+        O sistema orienta sua navegação de forma contínua.
+      </div>
+    </div>
+
+    <!-- Guia 2 -->
+    <div class="info top-right">
+      <div class="guia">
+        <div class="avatar"></div>
+        <div class="titulo">Comparação de Preços</div>
+      </div>
+      <div class="texto">
+        Ofertas sincronizadas entre múltiplas plataformas.
+        Análise em tempo real para decisões eficientes.
+      </div>
+    </div>
+
+    <!-- Guia 3 -->
+    <div class="info bottom-left">
+      <div class="guia">
+        <div class="avatar"></div>
+        <div class="titulo">Camada de Segurança</div>
+      </div>
+      <div class="texto">
+        Redirecionamento controlado para a origem.
+        O sistema minimiza riscos e fraudes.
+      </div>
+    </div>
+
+    <!-- Guia 4 -->
+    <div class="info bottom-right">
+      <div class="guia">
+        <div class="avatar"></div>
+        <div class="titulo">Interação Social</div>
+      </div>
+      <div class="texto">
+        Avatares, convites e presença simultânea.
+        O shopping funciona como ambiente conectado.
+      </div>
+    </div>
+
+  </div>
+</body>
+</html
